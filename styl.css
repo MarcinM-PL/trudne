@@ -1,0 +1,45 @@
+body{
+    font-family: georgia;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+header, footer{
+    background-color: #824555;
+    text-align: center;
+    padding: 20px;
+}
+#left,#center{
+    width: 30%;
+    height: 350px;
+}
+#left{
+    background-color: #A26475;
+}
+#center{
+   background-color:#824555 ;
+}
+#right{
+    background-color: #A26470;
+    width: 40%;
+    height: 350px;
+    overflow: auto;
+}
+img{
+    float: left;
+    width: 50px;
+}
+table,p,dl{
+    margin: 10px;
+}
+dl{
+    padding: 20px 0 0 0;
+}
+th,td{
+    border: 3px solid #824555;
+    padding: 5px;
+}
+main{
+    display: flex;
+    flex-direction: row;
+}
